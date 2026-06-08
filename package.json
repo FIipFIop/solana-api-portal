@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.0.2",
-    "@supabase/supabase-js": "^2.43.4",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "lucide-react": "^0.378.0",
@@ -21,7 +20,8 @@
     "tailwindcss-animate": "^1.0.7",
     "three": "^0.164.1",
     "@react-three/fiber": "^8.16.6",
-    "@react-three/drei": "^9.105.11"
+    "@react-three/drei": "^9.105.11",
+    "@supabase/supabase-js": "^2.43.4"
   },
   "devDependencies": {
     "@types/node": "^20",
